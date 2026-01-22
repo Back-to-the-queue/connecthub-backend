@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: connecthub-api
+
+    #datasource:
+    #url: jdbc:postgresql://localhost:5432/connecthub
+    #username: connecthub_user
+    #password: connecthub_pass
+    #driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  flyway:
+    enabled: false  # Changed from true to false
+
+server:
+  port: 8080
